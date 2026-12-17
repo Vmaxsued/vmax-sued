@@ -3,7 +3,7 @@
   <%- include('../partials/whatsapp-button') %>
 
 <!-- Betriebsferien Popup -->
-<div id="holiday-overlay" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.75); z-index:9999; align-items:center; justify-content:center; padding:20px;">
+<div id="holiday-overlay" onclick="if(event.target===this){this.style.display='none';localStorage.setItem('holidayDismissed','1');}" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.75); z-index:9999; align-items:center; justify-content:center; padding:20px; cursor:pointer;">
   <div style="background:#141414; border:1px solid #C87533; max-width:480px; width:100%; padding:40px 36px; position:relative; text-align:center;">
     <button onclick="document.getElementById('holiday-overlay').style.display='none'; localStorage.setItem('holidayDismissed','1');"
       style="position:absolute; top:16px; right:20px; background:none; border:none; color:#6B6B6B; font-size:22px; cursor:pointer; line-height:1;">×</button>
